@@ -1,0 +1,18 @@
+extends layout
+
+block content
+  h1 Monsters
+  table(class="table")
+    thead
+      tr
+        th ID 
+        th Name
+        th Damage
+        th Health 
+    tbody
+      each monster in monsterList 
+        tr 
+          td= monster._id 
+          td= monster.name 
+          td= monster.damage 
+          td= monster.health
